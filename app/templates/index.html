@@ -7,7 +7,7 @@
     <div class="availability reveal"><span class="pulse"></span> AVAILABLE JANUARY 2027 · JODHPUR, INDIA</div>
     <h1 class="hero-title reveal">Machine learning<br><span class="lime">&amp; data science.</span></h1>
     <p class="hero-lede reveal">I'm <strong>Alok Agarwal</strong>. I build demand forecasts, image classifiers and local AI assistants with Python, SQL, TensorFlow and PyTorch. My background is in SEO and digital marketing.</p>
-    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ats4" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a><a class="text-action" href="/static/resume.docx" download>Word résumé ↓</a></div>
+    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ats6" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a><a class="text-action" href="/static/resume.docx?v=ats6" download>Word résumé ↓</a></div>
     <div class="hero-foot reveal"><a href="#target-roles">Junior Data Scientist &amp; ML Engineer roles ↘</a><a href="#experience">Experience &amp; training ↘</a></div>
   </div>
   <div class="hero-visual reveal" aria-label="Portrait of Alok Agarwal">
@@ -19,7 +19,7 @@
 </section>
 <div class="marquee" aria-label="Areas of focus"><div class="marquee-track"><span>GENERATIVE AI <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b> GENERATIVE AI <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b></span></div></div>
 <section class="section-wrap section work-section" id="work">
-  <div class="section-head reveal"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Selected projects<span class="lime">.</span></h2></div><p class="head-note">A selection of projects across machine learning, generative AI, SQL and search analytics. Open any featured chart or screenshot at full size, or inspect the source code.</p></div>
+  <div class="section-head reveal"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Selected projects<span class="lime">.</span></h2></div><p class="head-note">For data science, start with retail forecasting and churn prediction. For ML engineering, see the VisionLab API and Sentinel fault ranking. MiniGPT Nexus shows how I tested document retrieval.</p></div>
   <div class="project-tools reveal" aria-label="Filter projects">
     <div class="project-filters" role="group" aria-label="Filter projects by category">
       <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All work <span>{{ projects|length }}</span></button>
@@ -61,7 +61,7 @@
   <div class="evidence-list">
   {% for slug, name, result, note, video in [
     ('retail','Retail forecasting','11.62% lower error','The LSTM beat a previous-week baseline across 30,171 held-out product weeks.',true),
-    ('visionlab','VisionLab','91.52% accuracy','The CNN recognised only 76.7% of shirts. I checked class recall and timed the FastAPI service separately.',true),
+    ('visionlab','VisionLab','91.52% accuracy','Shirt recall was 76.7%. Across 100 FastAPI requests, median latency was 67.84 ms and the 95th percentile was 101.97 ms.',true),
     ('minigpt','MiniGPT Nexus','8 of 12 hits','SQLite retrieval found all eight direct matches and missed four paraphrases in a small synthetic test.',true),
     ('churn','Bank customer churn','0.8695 ROC-AUC','Two models tied on ranking. I compared their F1 scores at the evaluated thresholds.',false),
     ('sentinel','Sentinel AIOps','80% in the top three','The model placed the injected fault in its first three suggestions in 24 of 30 test cases.',false)
