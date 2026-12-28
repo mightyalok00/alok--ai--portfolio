@@ -1,25 +1,25 @@
 {% extends "base.html" %}
-{% block title %}Alok Agarwal — Search × Data × AI{% endblock %}
+{% block title %}Alok Agarwal — AI/ML & Data Science | Python, SQL, PyTorch{% endblock %}
 {% block content %}
 <section class="hero section-wrap" id="home">
   <div class="hero-ambience" aria-hidden="true"></div>
   <div class="hero-copy">
-    <div class="availability reveal"><span class="pulse"></span> BUILDING AT THE INTERSECTION OF SEARCH, DATA & AI</div>
+    <div class="availability reveal"><span class="pulse"></span> AI/ML & DATA SCIENCE · JODHPUR, INDIA</div>
     <h1 class="hero-title reveal">I turn complex<br>questions into<br><span class="type-wrap"><span id="typed-word">insight</span><i class="caret">|</i></span><span class="title-period">.</span></h1>
-    <p class="hero-lede reveal">I'm <strong>Alok Agarwal</strong> — an SEO strategist and digital marketer expanding into data science and AI/ML. I connect business context with analytical thinking to build things that move decisions forward.</p>
-    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="{{ settings.linkedin_url }}" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a></div>
-    <div class="hero-foot reveal"><span><b>01</b> SEARCH STRATEGY</span><span><b>02</b> DATA & ANALYTICS</span><span><b>03</b> AI / ML PROJECTS</span></div>
+    <p class="hero-lede reveal">I'm <strong>Alok Agarwal</strong>. I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO.</p>
+    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a></div>
+    <div class="hero-foot reveal"><span><b>01</b> MACHINE LEARNING</span><span><b>02</b> DATA & ANALYTICS</span><span><b>03</b> AI / ML PROJECTS</span></div>
   </div>
   <div class="hero-visual reveal" aria-label="Animated abstract data visualization">
     <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div><div class="visual-orbit orbit-c"></div>
-    <div class="profile-card"><div class="profile-card-top"><span><i class="core-led"></i> THE PERSON BEHIND THE PROJECTS</span><span class="core-code">AA / 01</span></div><div class="profile-photo-wrap"><img class="profile-photo" src="{{ url_for('static', path='/images/alok-agarwal.jpg') }}" alt="Professional portrait of Alok Agarwal" width="768" height="768" fetchpriority="high"><div class="profile-photo-shade"></div><div class="profile-photo-caption"><strong>Alok Agarwal</strong><span>SEO · DATA · AI/ML</span></div></div><div class="profile-card-bottom"><span>CURIOUS BY DEFAULT</span><span class="core-status">● BUILDING IN PUBLIC</span></div></div>
+    <div class="profile-card"><div class="profile-card-top"><span><i class="core-led"></i> THE PERSON BEHIND THE PROJECTS</span><span class="core-code">AA / 01</span></div><div class="profile-photo-wrap"><img class="profile-photo" src="{{ url_for('static', path='/images/alok-agarwal.jpg') }}" alt="Professional portrait of Alok Agarwal" width="768" height="768" fetchpriority="high"><div class="profile-photo-shade"></div><div class="profile-photo-caption"><strong>Alok Agarwal</strong><span>AI/ML · DATA SCIENCE</span></div></div><div class="profile-card-bottom"><span>CURIOUS BY DEFAULT</span><span class="core-status">● BUILDING IN PUBLIC</span></div></div>
     <div class="float-chip chip-one"><span>↗</span> ANALYTICAL MINDSET</div><div class="float-chip chip-two"><span>✳</span> BUSINESS CONTEXT</div><div class="float-chip chip-three">PYTHON / SQL / ML</div><div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
   </div>
   <div class="hero-scroll"><span></span> SCROLL TO DISCOVER</div>
 </section>
-<div class="marquee" aria-label="Areas of focus"><div class="marquee-track"><span>SEARCH INTELLIGENCE <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b> SEARCH INTELLIGENCE <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b></span></div></div>
+<div class="marquee" aria-label="Areas of focus"><div class="marquee-track"><span>GENERATIVE AI <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b> GENERATIVE AI <b>✳</b> DATA SCIENCE <b>✳</b> MACHINE LEARNING <b>✳</b> MARKETING ANALYTICS <b>✳</b> PYTHON ENGINEERING <b>✳</b></span></div></div>
 <section class="section-wrap section work-section" id="work">
-  <div class="section-head reveal"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Proof of work<span class="lime">.</span></h2></div><p class="head-note">A selection of projects across SEO intelligence, machine learning, data analysis, and developer tooling. Explore the source code or live demos.</p></div>
+  <div class="section-head reveal"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Proof of work<span class="lime">.</span></h2></div><p class="head-note">A selection of projects across machine learning, generative AI, SQL and search analytics. Explore the source code or live demos.</p></div>
   <div class="project-tools reveal" aria-label="Filter projects">
     <div class="project-filters" role="group" aria-label="Filter projects by category">
       <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All work <span>08</span></button>
@@ -52,14 +52,14 @@
 <section class="section-wrap section case-studies-section" id="case-studies">
   <div class="section-head reveal"><div><p class="eyebrow">02 / ENGINEERING NOTES</p><h2>How I approach<br><span class="lime">real problems.</span></h2></div><p class="head-note">A concise guide to the work behind selected repositories. Visit the source for full methodology, code, and documented results.</p></div>
   <div class="expertise-grid">
-    <article class="expertise-card reveal"><span class="expertise-num">CASE 01</span><h3>SEO AI Intelligence</h3><p>Connect crawling and on-page signals with search intent, content gaps, model evaluation, and prioritized recommendations. Benchmarks and synthetic-data results should be distinguished from observational Search Console data.</p><div class="skill-line"><span>FastAPI</span><span>SEO</span><span>ML</span><span>NLP</span></div><a href="https://github.com/mightyalok00/seo-ai-intelligence" target="_blank" rel="noopener">Read architecture & methodology ↗</a></article>
-    <article class="expertise-card reveal"><span class="expertise-num">CASE 02</span><h3>Repo Doctor AI</h3><p>Analyze repository structure, testing, security, ML leakage risks, reproducibility and CI/CD. Patch proposals should be validated in a disposable environment before being described as verified.</p><div class="skill-line"><span>Python</span><span>AST</span><span>Pytest</span><span>Security</span></div><a href="https://github.com/mightyalok00/Repo-Doctor-AI" target="_blank" rel="noopener">Explore engineering approach ↗</a></article>
-    <article class="expertise-card reveal"><span class="expertise-num">CASE 03</span><h3>Predictive modelling</h3><p>Compare baselines and candidate models with reproducible preprocessing, train/test separation, cross-validation and metrics that explain trade-offs—not accuracy alone.</p><div class="skill-line"><span>scikit-learn</span><span>Validation</span><span>Metrics</span><span>Streamlit</span></div><a href="https://github.com/mightyalok00/bank-customer-churn-prediction" target="_blank" rel="noopener">Explore churn prediction ↗</a></article>
+    <article class="expertise-card reveal"><span class="expertise-num">CASE 01</span><h3>Retail demand forecasting</h3><p>I used last week’s sales as a baseline. For each product, the question was whether learning from a longer sales history reduced next week’s error.</p><a href="https://github.com/mightyalok00/ecommerce-intelligence">Review the code ↗</a></article>
+    <article class="expertise-card reveal"><span class="expertise-num">CASE 02</span><h3>VisionLab</h3><p>A single accuracy score hid mistakes between similar garments. I checked recall by class and packaged batch predictions behind a FastAPI endpoint.</p><a href="https://github.com/mightyalok00/visionlab-cnn-fastapi">Review the code ↗</a></article>
+    <article class="expertise-card reveal"><span class="expertise-num">CASE 03</span><h3>MiniGPT Nexus</h3><p>I used a pretrained model so I could focus on retrieval and serving within a limited GPU memory budget.</p><a href="https://github.com/mightyalok00/MiniGPT-Nexus">Review the code ↗</a></article>
   </div>
   <p class="metrics-note">Case-study summaries describe repository scope. Model scores and business outcomes should be checked in each project's documented results before being reused in hiring or client materials.</p>
 </section>
 
-<section class="metrics-band"><div class="section-wrap metrics-grid"><div class="metric reveal"><strong>08</strong><span>CURATED PROJECTS</span></div><div class="metric reveal"><strong>04<span class="lime">+</span></strong><span>PROJECT CATEGORIES</span></div><div class="metric reveal"><strong>Python<span class="lime">.</span></strong><span>CORE BUILDING TOOL</span></div><div class="metric reveal"><strong>SEO <span class="lime">×</span> AI</strong><span>THE DIFFERENTIATOR</span></div></div><p class="metrics-note">Selected public projects. Outcomes are not presented as client results.</p></section>
+<section class="metrics-band"><div class="section-wrap metrics-grid"><div class="metric reveal"><strong>11</strong><span>CURATED PROJECTS</span></div><div class="metric reveal"><strong>04<span class="lime">+</span></strong><span>PROJECT CATEGORIES</span></div><div class="metric reveal"><strong>Python<span class="lime">.</span></strong><span>CORE BUILDING TOOL</span></div><div class="metric reveal"><strong>SEO <span class="lime">×</span> AI</strong><span>THE DIFFERENTIATOR</span></div></div><p class="metrics-note">Selected public projects. Outcomes are not presented as client results.</p></section>
 <section class="section-wrap section expertise-section" id="expertise">
   <div class="section-head reveal"><div><p class="eyebrow">02 / WHAT I BRING</p><h2>Two worlds.<br>One <span class="lime">point of view.</span></h2></div><p class="head-note">Marketing gives me the business question. Data and engineering give me more ways to investigate it, test it, and communicate what matters.</p></div>
   <div class="expertise-grid">
@@ -70,20 +70,20 @@
   </div>
 </section>
 <section class="section-wrap section target-section" id="target-roles">
-  <div class="section-head reveal"><div><p class="eyebrow">04 / ROLE FOCUS</p><h2>Where I can<br><span class="lime">make an impact.</span></h2></div><p class="head-note">Targeting opportunities that combine search and marketing knowledge with evidence-led analysis. Project examples are linked above; no unverified employment, education, or credential claims are included.</p></div>
+  <div class="section-head reveal"><div><p class="eyebrow">04 / ROLE FOCUS</p><h2>Where I can<br><span class="lime">make an impact.</span></h2></div><p class="head-note">I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing.</p></div>
   <div class="target-role-grid">
-    <article class="target-role-card reveal"><span>01 / SEARCH</span><h3>SEO & Search Strategy</h3><p>Technical SEO, local search, content optimization, and search-performance reporting.</p></article>
-    <article class="target-role-card reveal"><span>02 / MARKETING DATA</span><h3>Marketing / SEO Analyst</h3><p>Campaign measurement, website analytics, reporting, dashboards, and actionable recommendations.</p></article>
-    <article class="target-role-card reveal"><span>03 / ANALYTICS</span><h3>Junior Data Analyst</h3><p>Python, SQL, exploratory analysis, and clearly communicated findings; also open to entry-level data science opportunities.</p></article>
+    <article class="target-role-card reveal"><span>01 / DATA SCIENCE</span><h3>Junior Data Scientist</h3><p>Demand forecasting, customer segmentation, model comparison and error analysis.</p></article>
+    <article class="target-role-card reveal"><span>02 / APPLIED AI</span><h3>Machine Learning Engineer</h3><p>PyTorch models, batch inference, FastAPI endpoints and Docker packaging.</p></article>
+    <article class="target-role-card reveal"><span>03 / ANALYTICS</span><h3>Junior Data Analyst</h3><p>SQL reporting and Python analysis. My SEO & Search Strategy background also supports Marketing / SEO Analyst work.</p></article>
   </div>
 </section>
 <section class="section-wrap section services-section"><div class="section-head reveal"><div><p class="eyebrow">04 / COLLABORATION</p><h2>Useful work.<br><span class="lime">Clear outcomes.</span></h2></div><p class="head-note">Available for relevant roles, freelance briefs, and collaborations where marketing context and analytical problem-solving can work together.</p></div><div class="services-list">{% for number, title, description in services %}<a href="#contact" class="service-row reveal"><span>{{ number }}</span><div><h3>{{ title }}</h3><p>{{ description }}</p></div><b>↗</b></a>{% endfor %}</div></section>
 <section class="offer-section"><div class="section-wrap offer-inner">
-  <div class="offer-copy reveal"><p class="eyebrow">05 / WORK TOGETHER</p><h2>From business question<br>to <span class="lime">useful output.</span></h2><p>Need a clearer SEO report, a practical analytics dashboard, or a Python prototype? Let's define the goal first and build toward a measurable result.</p></div>
+  <div class="offer-copy reveal"><p class="eyebrow">05 / WORK TOGETHER</p><h2>From business question<br>to <span class="lime">useful output.</span></h2><p>Need a forecasting model, an analytics dashboard or a Python prototype? Let's define the goal first and build toward a measurable result.</p></div>
   <div class="offer-cards">
     <a class="offer-card reveal" href="#contact"><span class="offer-number">01 / AUDIT</span><strong>SEO & analytics review</strong><small>Search visibility · reporting · prioritized actions</small><span class="offer-arrow">↗</span></a>
     <a class="offer-card reveal" href="#contact"><span class="offer-number">02 / BUILD</span><strong>Dashboard & Python prototype</strong><small>Data cleanup · visualization · workflow automation</small><span class="offer-arrow">↗</span></a>
-    <a class="offer-card reveal" href="#contact"><span class="offer-number">03 / COLLABORATE</span><strong>Roles & project partnerships</strong><small>SEO · analytics · data science · applied AI</small><span class="offer-arrow">↗</span></a>
+    <a class="offer-card reveal" href="#contact"><span class="offer-number">03 / COLLABORATE</span><strong>Roles & project partnerships</strong><small>Machine learning · data science · applied AI</small><span class="offer-arrow">↗</span></a>
   </div>
 </div></section>
 
@@ -96,7 +96,7 @@
       <button type="button" class="quick-question" data-answer="services" aria-pressed="false">What can you help a business with? <span>↗</span></button>
       <button type="button" class="quick-question" data-answer="approach" aria-pressed="false">How do you approach a project? <span>↗</span></button>
     </div>
-    <article class="quick-answer-panel" aria-live="polite"><span class="answer-kicker">PORTFOLIO GUIDE / 01</span><h3 id="quick-answer-title">Roles I'm targeting</h3><p id="quick-answer-text">I'm targeting SEO and search strategy roles, marketing/SEO analyst roles, and junior data analyst or entry-level data science opportunities where I can combine business context with analytical problem-solving.</p><a class="text-action" href="#contact">Start a conversation <span>↗</span></a></article>
+    <article class="quick-answer-panel" aria-live="polite"><span class="answer-kicker">PORTFOLIO GUIDE / 01</span><h3 id="quick-answer-title">Roles I'm targeting</h3><p id="quick-answer-text">I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing.</p><a class="text-action" href="#contact">Start a conversation <span>↗</span></a></article>
   </div>
 </section>
 
@@ -105,7 +105,7 @@
   <div class="faq-list reveal">
     <details class="faq-item">
       <summary><span class="faq-number">01</span><span class="faq-question">What roles are you looking for?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
-      <div class="faq-answer"><div><p>I’m targeting SEO and search strategy, marketing/SEO analyst, and junior data analyst roles. I’m also open to entry-level data science opportunities that value business context and analytical problem-solving.</p></div></div>
+      <div class="faq-answer"><div><p>I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing.</p></div></div>
     </details>
     <details class="faq-item">
       <summary><span class="faq-number">02</span><span class="faq-question">What can I expect from your projects?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
@@ -113,7 +113,7 @@
     </details>
     <details class="faq-item">
       <summary><span class="faq-number">03</span><span class="faq-question">Which tools and skills do you use?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
-      <div class="faq-answer"><div><p>My portfolio combines SEO and search analytics with Python, SQL/MySQL, Pandas, NumPy, scikit-learn, exploratory analysis, dashboards, and Streamlit prototypes.</p></div></div>
+      <div class="faq-answer"><div><p>I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO. I also use pandas, NumPy, scikit-learn, FastAPI and Docker.</p></div></div>
     </details>
     <details class="faq-item">
       <summary><span class="faq-number">04</span><span class="faq-question">Are the campaign metrics independently verified?</span><span class="faq-icon" aria-hidden="true">+</span></summary>

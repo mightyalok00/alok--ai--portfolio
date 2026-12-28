@@ -174,8 +174,8 @@ if (filterButtons.length && projectCards.length) {
 
 // Curated, profile-grounded answers; intentionally offline and not represented as a generative AI model.
 const quickAnswers = {
-  focus: { title: "Roles I'm targeting", text: "I'm targeting SEO and search strategy roles, marketing/SEO analyst roles, and junior data analyst or entry-level data science opportunities where I can combine business context with analytical problem-solving." },
-  projects: { title: "Projects worth reviewing", text: "Start with SEO AI Intelligence for search and applied AI, Repo Doctor AI for developer tooling, Bank Customer Churn for supervised learning, and Mega Market Sales Dashboard for business analytics. Each project links to its public repository." },
+  focus: { title: "Roles I'm targeting", text: "I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing." },
+  projects: { title: "Projects worth reviewing", text: "Start with retail demand forecasting for model evaluation, VisionLab for image classification and FastAPI, or MiniGPT Nexus for local RAG." },
   services: { title: "Ways I can help", text: "Potential project areas include technical/local SEO reviews, marketing performance reporting, data cleaning and dashboards, SQL analysis, and scoped Python prototypes. We should agree on deliverables and success criteria before work begins." },
   approach: { title: "My project approach", text: "Clarify the business question, inspect the available data or code, establish a baseline, document assumptions, validate results, and communicate limitations with practical next steps. I distinguish learning projects from verified client outcomes." }
 };
