@@ -45,7 +45,7 @@ def test_homepage_renders_projects_and_animation():
         assert 'href="#faq"' in response.text
         assert response.text.count('class="faq-item"') == 6
         assert "What roles are you looking for?" in response.text
-        assert "Are the campaign metrics independently verified?" in response.text
+        assert "How do you evaluate models before deployment?" in response.text
         stylesheet = client.get("/static/css/styles.css")
         assert stylesheet.status_code == 200
         assert "@keyframes ambient-drift" in stylesheet.text
@@ -229,7 +229,11 @@ def test_unverified_resume_is_not_published_and_case_studies_render():
         resume = client.get("/static/documents/alok-agarwal-resume.pdf")
         assert resume.status_code == 404
         private_draft = Path(__file__).resolve().parents[1] / "app" / "documents" / "alok-agarwal-resume-draft.pdf"
-        assert private_draft.is_file()
+        assert client.get("/static/documents/" + private_draft.name).status_code == 404
+        assert client.get("/documents/" + private_draft.name).status_code == 404
+        assert private_draft.name not in response.text
+        assert "/static/resume.pdf" in response.text
+        assert client.get("/static/resume.pdf").headers["content-type"] == "application/pdf"
 
 
 def test_portfolio_upgrade_has_project_filters_and_quick_answers():
@@ -248,14 +252,14 @@ def test_portfolio_upgrade_has_project_filters_and_quick_answers():
         assert "filter-hidden" in javascript.text
 
 
-def test_portfolio_omits_unverified_claims_and_marks_private_demos():
+def test_portfolio_uses_project_guides_and_evidence():
     with TestClient(app) as client:
         response = client.get("/")
         assert response.status_code == 200
         assert "Junior Data Scientist" in response.text
         assert "Machine Learning Engineer" in response.text
         assert "Background in SEO & digital marketing" in response.text
-        assert response.text.count('class="result-chart"') == 4
+        assert response.text.count('class="result-chart"') == 6
         for index in range(1, 5):
             assert client.get(f"/static/images/result{index}.png").status_code == 200
         assert client.get("/static/resume.pdf").content.startswith(b"%PDF")
@@ -265,7 +269,13 @@ def test_portfolio_omits_unverified_claims_and_marks_private_demos():
         assert "346K" not in response.text
         assert "Google Skillshop" not in response.text
         assert "WsCube Tech" not in response.text
-        assert response.text.count("Public demo unavailable at last check.") == 2
+        assert "Public demo unavailable" not in response.text
+        assert response.text.count("Project guide ↗") == 2
+        assert "Units sold by quarter" in response.text
+        assert "FARE ESTIMATION / ML" not in response.text
+        assert 'rel="canonical"' in response.text
+        for asset in ("actual_vs_predicted.png","cinematch-streamlit-dashboard.jpg"):
+            assert client.get("/static/images/"+asset).status_code == 200
 
 
 def test_contact_area_is_grouped_and_form_remains_accessible():

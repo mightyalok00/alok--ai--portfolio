@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     bio: str = "I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO."
     location: str = "Jodhpur, India"
     contact_email: str = "classyalok00@gmail.com"
-    contact_phone: str = "8209709106"
+    contact_phone: str = ""
     github_url: str = "https://github.com/mightyalok00"
     linkedin_url: str = "https://www.linkedin.com/in/alok-agarwal-seo-ai-ml/"
     instagram_url: str = ""

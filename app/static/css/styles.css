@@ -157,3 +157,10 @@
 .project-visual .result-chart{position:absolute;inset:0;z-index:2;display:block;background:#101820;cursor:zoom-in}
 .result-chart img{width:100%;height:100%;object-fit:contain;display:block}
 .result-chart:focus-visible{outline:3px solid #bef264;outline-offset:-4px}
+
+.unit-sales{width:85%;color:#e1ecea;font-size:14px}
+.quarter-bars{display:flex;gap:6px;height:84px;margin:10px 0}
+.quarter-bars span{display:flex;align-items:end;flex:1}
+.quarter-bars i{display:block;background:#76b6cf;width:100%;border-radius:3px 3px 0 0}
+.quarter-bars span:nth-child(n+5) i{background:#bbeb68}
+.years{display:flex;justify-content:space-around;font:12px monospace}

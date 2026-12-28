@@ -6,6 +6,13 @@
   <meta name="description" content="Alok Agarwal — I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO.">
   <meta property="og:title" content="Alok Agarwal — AI/ML & Data Science | Python, SQL, PyTorch">
   <meta property="og:description" content="I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO.">
+  {% if request.url.path == "/" %}
+  <link rel="canonical" href="https://alok-ai-portfolio.onrender.com/">
+  <meta property="og:url" content="https://alok-ai-portfolio.onrender.com/">
+  <meta property="og:image" content="https://alok-ai-portfolio.onrender.com/static/images/result1.png">
+  <meta property="og:image:alt" content="Alok Agarwal's retail demand forecasting dashboard">
+  <meta name="twitter:image" content="https://alok-ai-portfolio.onrender.com/static/images/result1.png">
+  {% endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Alok Agarwal Portfolio">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -18,6 +25,7 @@
     "@type": "Person",
     "name": settings.owner_name,
     "url": settings.site_url,
+    "knowsAbout": ["Machine Learning", "Data Science", "Python", "SQL", "Time Series Forecasting", "Computer Vision", "Generative AI", "Search Engine Optimization"],
     "jobTitle": "Search Engine Optimization Specialist",
     "address": {"@type": "PostalAddress", "addressLocality": "Jodhpur", "addressCountry": "IN"},
     "sameAs": [settings.github_url, settings.linkedin_url]
@@ -25,7 +33,7 @@
   <title>{% block title %}{{ settings.site_name }}{% endblock %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}?v=ml2">
+  <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}?v=ml3">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -37,5 +45,5 @@
   </header>
   <main id="main-content">{% block content %}{% endblock %}</main>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">A<span>.</span></span><span>ALOK AGARWAL<small>BUILT WITH CURIOSITY</small></span></a><span class="footer-note">Jodhpur, India · Open to meaningful opportunities</span><div class="footer-social"><a href="{{ settings.github_url }}" target="_blank" rel="noopener">GitHub ↗</a><a href="{{ settings.linkedin_url }}" target="_blank" rel="noopener">LinkedIn ↗</a><a href="/privacy">Privacy</a></div></footer>
-  <script src="{{ url_for('static', path='/js/main.js') }}?v=ml2" defer></script>
+  <script src="{{ url_for('static', path='/js/main.js') }}?v=ml3" defer></script>
 </body></html>
