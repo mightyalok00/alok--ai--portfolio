@@ -241,10 +241,10 @@ def home(request: Request):
     context["featured_projects"] = [project for project in PROJECTS if project["featured"]]
     context["project_count"] = len(PROJECTS)
     context["services"] = [
-        ("01", "SEO & search performance", "Technical SEO, local search, content optimization, and search-performance reporting."),
-        ("02", "Marketing analytics", "Translate campaign and website data into dashboards, clear KPIs, and next-step recommendations."),
-        ("03", "Data science prototypes", "Explore a business question with Python, SQL, exploratory analysis, and carefully evaluated ML models."),
-        ("04", "Automation & AI experiments", "Prototype useful workflows and AI-enabled tools with a focus on measurable outcomes."),
+        ("01", "Demand forecasting", "Compare a forecast with the previous week and measure error by product."),
+        ("02", "Computer vision", "Inspect class-level errors and serve batch predictions with FastAPI."),
+        ("03", "Applied generative AI", "Connect document retrieval and OCR to a local language model."),
+        ("04", "Data analysis", "Use SQL and Python to identify customer segments and explain trends."),
     ]
     return templates.TemplateResponse(request=request, name="index.html", context=context)
 

@@ -56,7 +56,7 @@ if ("IntersectionObserver" in window) {
 const typed = document.getElementById("typed-word");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if (typed && !reducedMotion) {
-  const words = ["insight", "momentum", "solutions", "growth"];
+  const words = ["insight", "forecasts", "answers", "insight"];
   let wordIndex = 0;
   let charIndex = words[0].length;
   let deleting = false;
@@ -176,7 +176,7 @@ if (filterButtons.length && projectCards.length) {
 const quickAnswers = {
   focus: { title: "Roles I'm targeting", text: "I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing." },
   projects: { title: "Projects worth reviewing", text: "Start with retail demand forecasting for model evaluation, VisionLab for image classification and FastAPI, or MiniGPT Nexus for local RAG." },
-  services: { title: "Ways I can help", text: "Potential project areas include technical/local SEO reviews, marketing performance reporting, data cleaning and dashboards, SQL analysis, and scoped Python prototypes. We should agree on deliverables and success criteria before work begins." },
+  services: { title: "Ways I can help", text: "I build forecasting models, evaluate classifiers, analyse data in SQL and package Python tools with FastAPI and Docker." },
   approach: { title: "My project approach", text: "Clarify the business question, inspect the available data or code, establish a baseline, document assumptions, validate results, and communicate limitations with practical next steps. I distinguish learning projects from verified client outcomes." }
 };
 const quickQuestionButtons = document.querySelectorAll("[data-answer]");

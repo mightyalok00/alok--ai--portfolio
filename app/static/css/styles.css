@@ -153,3 +153,7 @@
 @media(max-width:900px){.contact-layout{grid-template-columns:minmax(230px,.8fr) minmax(0,1.2fr);gap:16px}.contact-info{padding:16px}.contact-form{padding:19px}.contact-fields-row{grid-template-columns:1fr;gap:16px}}
 @media(max-width:700px){.contact-shell{padding-top:68px;padding-bottom:68px}.contact-heading{align-items:flex-start;flex-direction:column;gap:15px;margin-bottom:24px}.contact-heading h2{font-size:42px;letter-spacing:-2.4px}.contact-heading>p{font-size:11px}.contact-layout{grid-template-columns:1fr;gap:15px}.contact-info{order:2}.contact-form{order:1;padding:17px}.contact-form-heading>span:last-child{font-size:6px}.contact-submit-row{align-items:flex-start;flex-direction:column;gap:12px}.contact-social{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.contact-method{transition:none}.contact-method:hover{transform:none}}
+
+.project-visual .result-chart{position:absolute;inset:0;z-index:2;display:block;background:#101820;cursor:zoom-in}
+.result-chart img{width:100%;height:100%;object-fit:contain;display:block}
+.result-chart:focus-visible{outline:3px solid #bef264;outline-offset:-4px}

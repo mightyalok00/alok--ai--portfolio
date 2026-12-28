@@ -252,8 +252,13 @@ def test_portfolio_omits_unverified_claims_and_marks_private_demos():
     with TestClient(app) as client:
         response = client.get("/")
         assert response.status_code == 200
-        assert "SEO & Search Strategy" in response.text
-        assert "Marketing / SEO Analyst" in response.text
+        assert "Junior Data Scientist" in response.text
+        assert "Machine Learning Engineer" in response.text
+        assert "Background in SEO & digital marketing" in response.text
+        assert response.text.count('class="result-chart"') == 4
+        for index in range(1, 5):
+            assert client.get(f"/static/images/result{index}.png").status_code == 200
+        assert client.get("/static/resume.pdf").content.startswith(b"%PDF")
         assert "Junior Data Analyst" in response.text
         assert 'href="#target-roles"' in response.text
         assert "236%" not in response.text
