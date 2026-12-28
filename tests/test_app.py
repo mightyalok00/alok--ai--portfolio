@@ -268,7 +268,12 @@ def test_portfolio_uses_project_guides_and_evidence():
         assert "236%" not in response.text
         assert "346K" not in response.text
         assert "Google Skillshop" not in response.text
-        assert "WsCube Tech" not in response.text
+        assert "WsCube Tech, Jodhpur" in response.text
+        assert "MAY – DEC 2026" in response.text
+        assert "Business Owner" in response.text
+        assert response.text.count('class="evidence-row reveal"') == 5
+        assert response.text.count("Watch 1 min") == 3
+        assert "All work <span>11</span>" in response.text
         assert "Public demo unavailable" not in response.text
         assert response.text.count("Project guide ↗") == 2
         assert "Units sold by quarter" in response.text

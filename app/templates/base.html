@@ -33,7 +33,7 @@
   <title>{% block title %}{{ settings.site_name }}{% endblock %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}?v=ml3">
+  <link rel="stylesheet" href="{{ url_for('static', path='/css/styles.css') }}?v=portfolio5">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -41,9 +41,9 @@
   <header class="header">
     <a class="brand" href="#home"><span class="brand-icon">A<span>.</span></span><span>ALOK AGARWAL<small>AI/ML × DATA SCIENCE</small></span></a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
-    <nav class="nav" id="primary-navigation" aria-label="Main navigation"><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#expertise">Expertise</a><a href="#target-roles">Roles</a><a href="#faq">FAQs</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a></nav>
+    <nav class="nav" id="primary-navigation" aria-label="Main navigation"><a href="#work">Work</a><a href="#case-studies">Case studies</a><a href="#experience">Experience</a><a href="#target-roles">Roles</a><a href="#faq">FAQs</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a></nav>
   </header>
   <main id="main-content">{% block content %}{% endblock %}</main>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">A<span>.</span></span><span>ALOK AGARWAL<small>BUILT WITH CURIOSITY</small></span></a><span class="footer-note">Jodhpur, India · Open to meaningful opportunities</span><div class="footer-social"><a href="{{ settings.github_url }}" target="_blank" rel="noopener">GitHub ↗</a><a href="{{ settings.linkedin_url }}" target="_blank" rel="noopener">LinkedIn ↗</a><a href="/privacy">Privacy</a></div></footer>
-  <script src="{{ url_for('static', path='/js/main.js') }}?v=ml3" defer></script>
+  <script src="{{ url_for('static', path='/js/main.js') }}?v=portfolio5" defer></script>
 </body></html>

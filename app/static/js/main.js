@@ -52,32 +52,7 @@ if ("IntersectionObserver" in window) {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
 
-// Type-and-delete hero words. Motion is disabled for reduced-motion preferences.
-const typed = document.getElementById("typed-word");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-if (typed && !reducedMotion) {
-  const words = ["insight", "forecasts", "answers", "insight"];
-  let wordIndex = 0;
-  let charIndex = words[0].length;
-  let deleting = false;
-  function typeLoop() {
-    const word = words[wordIndex];
-    typed.textContent = word.slice(0, charIndex);
-    let delay = deleting ? 48 : 90;
-    if (!deleting && charIndex === word.length) {
-      deleting = true;
-      delay = 1350;
-    } else if (deleting && charIndex === 0) {
-      deleting = false;
-      wordIndex = (wordIndex + 1) % words.length;
-      delay = 280;
-    } else {
-      charIndex += deleting ? -1 : 1;
-    }
-    window.setTimeout(typeLoop, delay);
-  }
-  window.setTimeout(typeLoop, 1100);
-}
 
 // Gentle pointer tilt on desktop only.
 const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -124,55 +99,36 @@ if (canHover && !reducedMotion) {
 
 // Expand the gallery on demand to keep the first view focused.
 const showProjectsButton = document.getElementById("show-all-projects");
-if (showProjectsButton) {
-  showProjectsButton.addEventListener("click", () => {
-    const expanded = showProjectsButton.getAttribute("aria-expanded") === "true";
-    const nextExpanded = !expanded;
-    showProjectsButton.setAttribute("aria-expanded", String(nextExpanded));
-    showProjectsButton.innerHTML = nextExpanded
-      ? 'Show fewer projects <span>−</span>'
-      : 'Show all projects <span>＋</span>';
-    document.querySelectorAll(".extra-project").forEach((card) => {
-      card.classList.toggle("project-expanded", nextExpanded);
-      if (nextExpanded) card.classList.add("is-visible");
-    });
-  });
-}
-
-
-// Accessible client-side project filters. No third-party scripts or tracking required.
 const filterButtons = document.querySelectorAll("[data-filter]");
 const projectCards = document.querySelectorAll("#project-grid .project-card");
 const filterStatus = document.getElementById("project-filter-status");
-if (filterButtons.length && projectCards.length) {
-  filterButtons.forEach((button) => button.addEventListener("click", () => {
-    const filter = button.dataset.filter;
-    let visible = 0;
-    filterButtons.forEach((item) => {
-      const active = item === button;
-      item.classList.toggle("is-active", active);
-      item.setAttribute("aria-pressed", String(active));
-    });
-    projectCards.forEach((card) => {
-      const matches = filter === "all" || (card.dataset.categories || "").split(/\s+/).includes(filter);
-      card.classList.toggle("filter-hidden", !matches);
-      card.classList.toggle("project-expanded", matches);
-      if (matches) {
-        visible += 1;
-        card.classList.add("is-visible");
-      }
-    });
-    if (filterStatus) filterStatus.textContent = `Showing ${visible} project${visible === 1 ? "" : "s"}${filter === "all" ? " across all categories" : ` in ${button.textContent.trim().replace(/\s+\d+$/, "")}`}.`;
-    if (showProjectsButton) {
-      const allVisible = filter === "all";
-      showProjectsButton.setAttribute("aria-expanded", String(allVisible));
-      showProjectsButton.innerHTML = allVisible ? 'Show fewer projects <span>−</span>' : 'Show all projects <span>＋</span>';
-      document.querySelectorAll(".extra-project").forEach((card) => card.classList.toggle("project-expanded", allVisible));
+function displayProjects(filter, expanded) {
+  let visible = 0;
+  filterButtons.forEach(button => {
+    const active = filter === button.dataset.filter;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  projectCards.forEach(card => {
+    const matches = filter === "all" || card.dataset.categories.trim().split(/\s+/).includes(filter);
+    const show = matches && (expanded || !card.classList.contains("extra-project"));
+    card.classList.toggle("filter-hidden", !show);
+    card.classList.toggle("project-expanded", show && card.classList.contains("extra-project"));
+    if (show) {
+      visible++;
+      card.classList.add("is-visible");
     }
-  }));
+  });
+  if (filterStatus) filterStatus.textContent = "Showing " + visible + " of " + projectCards.length + " projects.";
+  if (showProjectsButton) {
+    const all = expanded && filter === "all";
+    showProjectsButton.setAttribute("aria-expanded", String(all));
+    showProjectsButton.innerHTML = all ? 'Show fewer projects <span>−</span>' : 'Show all projects <span>＋</span>';
+  }
 }
+filterButtons.forEach(button => button.addEventListener("click", () => displayProjects(button.dataset.filter, true)));
+showProjectsButton?.addEventListener("click", () => displayProjects("all", showProjectsButton.getAttribute("aria-expanded") !== "true"));
 
-// Curated, profile-grounded answers; intentionally offline and not represented as a generative AI model.
 const quickAnswers = {
   focus: { title: "Roles I'm targeting", text: "I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing." },
   projects: { title: "Projects worth reviewing", text: "Start with retail demand forecasting for model evaluation, VisionLab for image classification and FastAPI, or MiniGPT Nexus for local RAG." },
