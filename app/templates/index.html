@@ -7,7 +7,7 @@
     <div class="availability reveal"><span class="pulse"></span> AVAILABLE JANUARY 2027 · JODHPUR, INDIA</div>
     <h1 class="hero-title reveal">Machine learning<br><span class="lime">&amp; data science.</span></h1>
     <p class="hero-lede reveal">I'm <strong>Alok Agarwal</strong>. I build demand forecasts, image classifiers and local AI assistants with Python, SQL, TensorFlow and PyTorch. My background is in SEO and digital marketing.</p>
-    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ats6" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a><a class="text-action" href="/static/resume.docx?v=ats6" download>Word résumé ↓</a></div>
+    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ats7" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a><a class="text-action" href="/static/resume.docx?v=ats7" download>Word résumé ↓</a></div>
     <div class="hero-foot reveal"><a href="#target-roles">Junior Data Scientist &amp; ML Engineer roles ↘</a><a href="#experience">Experience &amp; training ↘</a></div>
   </div>
   <div class="hero-visual reveal" aria-label="Portrait of Alok Agarwal">
@@ -49,7 +49,7 @@
         {% elif project.visual == "eda" %}<div class="eda-ui"><div class="eda-scatter">{% for i in range(36) %}<i style="--i:{{ i }}"></i>{% endfor %}</div><div class="eda-legend"><span>CARAT</span><span>PRICE</span><span>QUALITY</span></div></div>
         {% else %}<div class="code-ui"><span>class</span> RepositoryDoctor:<br>&nbsp;&nbsp;<span>def</span> inspect(self):<br>&nbsp;&nbsp;&nbsp;&nbsp;return findings<br><div class="code-success">✓ ANALYSIS COMPLETE</div></div>{% endif %}
       </div>
-      <div class="project-body"><p class="project-kind">{{ project.type }}</p><h3>{{ project.name }}</h3><p class="project-summary">{{ project.summary }}</p><div class="tags">{% for tag in project.stack %}<span>{{ tag }}</span>{% endfor %}</div><div class="project-links">{% if project.number in ["01","02","03","04"] %}<a href="/static/cases/{{ {"01":"retail","02":"visionlab","03":"minigpt","04":"churn"}[project.number] }}.html">Case study ↗</a>{% endif %}<a href="{{ project.repo }}" target="_blank" rel="noopener">Source code <span>↗</span></a>{% if project.demo %}<a href="{{ project.demo }}" target="_blank" rel="noopener">Live demo <span>↗</span></a>{% elif project.number in ["05","06"] %}<a href="{{ project.repo }}#readme" target="_blank" rel="noopener">Project guide ↗</a>{% endif %}</div></div>
+      <div class="project-body"><p class="project-kind">{{ project.type }}</p><h3>{{ project.name }}</h3><p class="project-summary">{{ project.summary }}</p><div class="tags">{% for tag in project.stack %}<span>{{ tag }}</span>{% endfor %}</div><div class="project-links">{% if project.number in ["01","02","03","04"] %}<a href="/static/cases/{{ {"01":"retail","02":"visionlab","03":"minigpt","04":"churn"}[project.number] }}.html">Case study ↗</a>{% endif %}<a href="{{ project.repo }}" target="_blank" rel="noopener">Source code <span>↗</span></a>{% if project.number in ["01","02","03"] %}<a href="/static/cases/{{ {"01":"retail","02":"visionlab","03":"minigpt"}[project.number] }}.html#explore">Explore results →</a>{% endif %}{% if project.demo %}<a href="{{ project.demo }}" target="_blank" rel="noopener">Live demo <span>↗</span></a>{% elif project.number in ["05","06"] %}<a href="{{ project.repo }}#readme" target="_blank" rel="noopener">Project guide ↗</a>{% endif %}</div></div>
     </article>
     {% endfor %}
   </div>
@@ -57,7 +57,7 @@
 </section>
 
 <section class="section-wrap section case-studies-section" id="case-studies">
-  <div class="section-head reveal"><div><p class="eyebrow">02 / CASE STUDIES</p><h2>What the models<br><span class="lime">got right.</span></h2></div><p class="head-note">See how I tested each model, which errors mattered and where the results fall short. The first three studies include one-minute walkthroughs.</p></div>
+  <div class="section-head reveal"><div><p class="eyebrow">02 / CASE STUDIES</p><h2>What the models<br><span class="lime">got right.</span></h2></div><p class="head-note">Change the forecast baseline, compare inference speeds or inspect individual retrieval results. These interactive examples use recorded test data. The first three studies include one-minute walkthroughs.</p></div>
   <div class="evidence-list">
   {% for slug, name, result, note, video in [
     ('retail','Retail forecasting','11.62% lower error','The LSTM beat a previous-week baseline across 30,171 held-out product weeks.',true),
@@ -66,7 +66,7 @@
     ('churn','Bank customer churn','0.8695 ROC-AUC','Two models tied on ranking. I compared their F1 scores at the evaluated thresholds.',false),
     ('sentinel','Sentinel AIOps','80% in the top three','The model placed the injected fault in its first three suggestions in 24 of 30 test cases.',false)
   ] %}
-    <article class="evidence-row reveal"><div><h3>{{ name }}</h3><strong>{{ result }}</strong></div><p>{{ note }}</p><div><a href="/static/cases/{{ slug }}.html">Read study ↗</a>{% if video %}<a href="/static/cases/{{ slug }}.mp4">Watch 1 min ▶</a>{% endif %}</div></article>
+    <article class="evidence-row reveal"><div><h3>{{ name }}</h3><strong>{{ result }}</strong></div><p>{{ note }}</p><div><a href="/static/cases/{{ slug }}.html">Read study ↗{% if slug in ["visionlab","sentinel","minigpt","retail"] %}</a><a href="/static/cases/{{ slug }}.html#explore">Explore results →{% endif %}</a>{% if video %}<a href="/static/cases/{{ slug }}.mp4">Watch 1 min ▶</a>{% endif %}</div></article>
   {% endfor %}
   </div>
   <a class="text-action" href="https://github.com/mightyalok00/mightyalok00/blob/main/docs/case-studies.md">View all five studies on GitHub ↗</a>
@@ -93,8 +93,8 @@
   <div class="career-grid">
     <div><h3>Professional experience</h3>
       <article><small>OCT 2025 – PRESENT</small><h4>Search Engine Optimization Specialist</h4><p>The Local Strategist</p><p>I track search and landing page performance in GA4 and Search Console. In one three-month campaign, organic clicks rose from 299 to 809 and average position improved from 32.7 to 5.7.</p></article>
-      <article><small>OCT – NOV 2025</small><h4>SEO Intern</h4><p>School Of Odd Thinkers</p><p>I compared search intent with page content and reviewed headings, metadata and internal links.</p></article>
-      <article><small>2018 – 2025</small><h4>Business Owner</h4><p>Self-employed</p></article>
+      <article><small>OCT – NOV 2025</small><h4>SEO Intern</h4><p>School Of Odd Thinkers</p><p>During this internship alongside my role at The Local Strategist, I compared search intent with page content and reviewed headings, metadata and internal links.</p></article>
+      <article><small>2018 – 2025</small><h4>Business Owner</h4><p>Self-employed · I ran my own business before moving into SEO and digital marketing.</p></article>
     </div>
     <div><h3>Education &amp; training</h3>
       <article><small>MAY – DEC 2026</small><h4>Data Science &amp; AI Mentorship Program with GenAI</h4><p>WsCube Tech, Jodhpur</p><p>Python, SQL, statistics, machine learning, deep learning and generative AI. For my capstone, I analysed 541,909 retail invoice lines and built a dashboard for forecasts, customer segments and recommendations.</p><a href="/static/cases/retail.html">Explore the capstone ↗</a></article>
