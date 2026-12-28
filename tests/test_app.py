@@ -290,3 +290,17 @@ def test_contact_area_is_grouped_and_form_remains_accessible():
         assert 'for="contact-topic"' in response.text
         assert 'for="contact-message"' in response.text
         assert 'action="/contact" method="post"' in response.text
+
+
+def test_public_application_files_and_case_pages():
+    with TestClient(app) as client:
+        home = client.get("/").text
+        sitemap = client.get("/sitemap.xml").text
+        assert "/static/resume.docx" in home
+        assert client.get("/static/resume.docx").content.startswith(b"PK")
+        for slug in ("retail", "visionlab", "minigpt", "churn", "sentinel"):
+            path = f"/static/cases/{slug}.html"
+            assert path in home and path in sitemap
+            page = client.get(path)
+            assert page.status_code == 200
+            assert "Limitations and next steps" in page.text

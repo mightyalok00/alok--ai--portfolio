@@ -140,7 +140,7 @@ PROJECTS = [{'name': 'Retail demand forecasting',
   'repo': 'https://github.com/mightyalok00/visionlab-cnn-fastapi',
   'summary': 'My CNN classified 91.52% of 10,000 Fashion-MNIST test images correctly. Shirt recall was '
              'only 76.7%, showing where the model still struggles.',
-  'stack': ['PyTorch', 'CNN', 'FastAPI', 'Docker'],
+  'stack': ['TensorFlow', 'CNN', 'FastAPI', 'Docker'],
   'visual': 'churn',
   'type': 'ML · PYTHON',
   'demo': '',
@@ -150,7 +150,7 @@ PROJECTS = [{'name': 'Retail demand forecasting',
   'repo': 'https://github.com/mightyalok00/MiniGPT-Nexus',
   'summary': 'I integrated pretrained Qwen3 4B into a local retrieval-augmented generation (RAG) '
              'application for a 6 GB GPU.',
-  'stack': ['Generative AI', 'RAG', 'PyTorch', 'FastAPI'],
+  'stack': ['Generative AI', 'RAG', 'PyTorch', 'SQLite'],
   'visual': 'churn',
   'type': 'ML · PYTHON · RAG',
   'demo': '',
@@ -328,6 +328,11 @@ def sitemap(request: Request):
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         f'<url><loc>{xml_escape(base)}/</loc></url>'
+        f'<url><loc>{xml_escape(base)}/static/cases/retail.html</loc></url>'
+        f'<url><loc>{xml_escape(base)}/static/cases/visionlab.html</loc></url>'
+        f'<url><loc>{xml_escape(base)}/static/cases/minigpt.html</loc></url>'
+        f'<url><loc>{xml_escape(base)}/static/cases/churn.html</loc></url>'
+        f'<url><loc>{xml_escape(base)}/static/cases/sentinel.html</loc></url>'
         '</urlset>'
     )
     return Response(content=xml, media_type="application/xml")

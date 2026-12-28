@@ -7,7 +7,7 @@
     <div class="availability reveal"><span class="pulse"></span> AI/ML & DATA SCIENCE · JODHPUR, INDIA</div>
     <h1 class="hero-title reveal">I turn data<br>into<br><span class="type-wrap"><span id="typed-word">insight</span><i class="caret">|</i></span><span class="title-period">.</span></h1>
     <p class="hero-lede reveal">I'm <strong>Alok Agarwal</strong>. I build forecasting, computer vision and generative AI applications with Python, SQL and PyTorch. My background is in digital marketing and SEO.</p>
-    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ml3" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a></div>
+    <div class="hero-cta reveal"><a class="btn btn-primary magnetic" href="#work">Explore selected work <span>↘</span></a><a class="btn btn-outline" href="/static/resume.pdf?v=ats4" target="_blank" rel="noopener">Résumé (PDF) <span>↗</span></a><a class="text-action" href="/static/resume.docx" download>Word résumé ↓</a></div>
     <div class="hero-foot reveal"><span><b>01</b> MACHINE LEARNING</span><span><b>02</b> DATA & ANALYTICS</span><span><b>03</b> AI / ML PROJECTS</span></div>
   </div>
   <div class="hero-visual reveal" aria-label="Animated abstract data visualization">
@@ -49,7 +49,7 @@
         {% elif project.visual == "eda" %}<div class="eda-ui"><div class="eda-scatter">{% for i in range(36) %}<i style="--i:{{ i }}"></i>{% endfor %}</div><div class="eda-legend"><span>CARAT</span><span>PRICE</span><span>QUALITY</span></div></div>
         {% else %}<div class="code-ui"><span>class</span> RepositoryDoctor:<br>&nbsp;&nbsp;<span>def</span> inspect(self):<br>&nbsp;&nbsp;&nbsp;&nbsp;return findings<br><div class="code-success">✓ ANALYSIS COMPLETE</div></div>{% endif %}
       </div>
-      <div class="project-body"><p class="project-kind">{{ project.type }}</p><h3>{{ project.name }}</h3><p class="project-summary">{{ project.summary }}</p><div class="tags">{% for tag in project.stack %}<span>{{ tag }}</span>{% endfor %}</div><div class="project-links"><a href="{{ project.repo }}" target="_blank" rel="noopener">Source code <span>↗</span></a>{% if project.demo %}<a href="{{ project.demo }}" target="_blank" rel="noopener">Live demo <span>↗</span></a>{% elif project.number in ["05","06"] %}<a href="{{ project.repo }}#readme" target="_blank" rel="noopener">Project guide ↗</a>{% endif %}</div></div>
+      <div class="project-body"><p class="project-kind">{{ project.type }}</p><h3>{{ project.name }}</h3><p class="project-summary">{{ project.summary }}</p><div class="tags">{% for tag in project.stack %}<span>{{ tag }}</span>{% endfor %}</div><div class="project-links">{% if project.number in ["01","02","03","04"] %}<a href="/static/cases/{{ {"01":"retail","02":"visionlab","03":"minigpt","04":"churn"}[project.number] }}.html">Case study ↗</a>{% endif %}<a href="{{ project.repo }}" target="_blank" rel="noopener">Source code <span>↗</span></a>{% if project.demo %}<a href="{{ project.demo }}" target="_blank" rel="noopener">Live demo <span>↗</span></a>{% elif project.number in ["05","06"] %}<a href="{{ project.repo }}#readme" target="_blank" rel="noopener">Project guide ↗</a>{% endif %}</div></div>
     </article>
     {% endfor %}
   </div>
@@ -57,7 +57,7 @@
 </section>
 
 <section class="section-wrap section case-studies-section" id="case-studies">
-  <div class="section-head reveal"><div><p class="eyebrow">02 / ENGINEERING NOTES</p><h2>How I approach<br><span class="lime">real problems.</span></h2></div><p class="head-note"><a class="text-action" href="https://github.com/mightyalok00/mightyalok00/blob/main/docs/case-studies.md">See all four studies, charts and limitations ↗</a></p></div>
+  <div class="section-head reveal"><div><p class="eyebrow">02 / ENGINEERING NOTES</p><h2>How I approach<br><span class="lime">real problems.</span></h2></div><p class="head-note"><a class="text-action" href="https://github.com/mightyalok00/mightyalok00/blob/main/docs/case-studies.md">See all five studies on GitHub ↗</a><br><a class="text-action" href="/static/cases/sentinel.html">Sentinel AIOps benchmark ↗</a></p></div>
   <div class="expertise-grid">
     <article class="expertise-card reveal"><span class="expertise-num">CASE 01</span><h3>Retail demand forecasting</h3><p>I used last week’s sales as a baseline. For each product, the question was whether learning from a longer sales history reduced next week’s error.</p><a href="https://github.com/mightyalok00/ecommerce-intelligence">Review the code ↗</a></article>
     <article class="expertise-card reveal"><span class="expertise-num">CASE 02</span><h3>VisionLab</h3><p>A single accuracy score hid mistakes between similar garments. I checked recall by class and packaged batch predictions behind a FastAPI endpoint.</p><a href="https://github.com/mightyalok00/visionlab-cnn-fastapi">Review the code ↗</a></article>
@@ -80,7 +80,7 @@
   <div class="section-head reveal"><div><p class="eyebrow">04 / ROLE FOCUS</p><h2>Where I can<br><span class="lime">make an impact.</span></h2></div><p class="head-note">I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing.</p></div>
   <div class="target-role-grid">
     <article class="target-role-card reveal"><span>01 / DATA SCIENCE</span><h3>Junior Data Scientist</h3><p>Demand forecasting, customer segmentation, model comparison and error analysis.</p></article>
-    <article class="target-role-card reveal"><span>02 / APPLIED AI</span><h3>Machine Learning Engineer</h3><p>PyTorch models, batch inference, FastAPI endpoints and Docker packaging.</p></article>
+    <article class="target-role-card reveal"><span>02 / APPLIED AI</span><h3>Machine Learning Engineer</h3><p>TensorFlow and PyTorch, batch inference, FastAPI endpoints and Docker packaging.</p></article>
     <article class="target-role-card reveal"><span>03 / ANALYTICS</span><h3>Junior Data Analyst</h3><p>SQL reporting, customer segmentation and Python dashboards informed by my digital marketing background.</p></article>
   </div>
 </section>
