@@ -263,14 +263,14 @@ def test_portfolio_uses_project_guides_and_evidence():
         for index in range(1, 5):
             assert client.get(f"/static/images/result{index}.png").status_code == 200
         assert client.get("/static/resume.pdf").content.startswith(b"%PDF")
-        assert "Junior Data Analyst" in response.text
+        assert "AI Engineer" in response.text
         assert 'href="#target-roles"' in response.text
         assert "236%" not in response.text
         assert "346K" not in response.text
         assert "Google Skillshop" not in response.text
         assert "WsCube Tech, Jodhpur" in response.text
         assert "MAY – DEC 2026" in response.text
-        assert "Business Owner" in response.text
+        assert "Business Owner" not in response.text
         assert response.text.count('class="evidence-row reveal"') == 5
         assert response.text.count("Watch 1 min") == 3
         assert "All work <span>11</span>" in response.text
