@@ -271,6 +271,7 @@ def test_portfolio_uses_project_guides_and_evidence():
         assert "WsCube Tech, Jodhpur" in response.text
         assert "MAY – DEC 2026" in response.text
         assert "Business Owner" not in response.text
+        assert "own business" not in response.text.lower()
         assert response.text.count('class="evidence-row reveal"') == 5
         assert response.text.count("Watch 1 min") == 3
         assert "All work <span>11</span>" in response.text
