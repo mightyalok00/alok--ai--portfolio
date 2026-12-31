@@ -181,3 +181,10 @@
 .career-grid h4{font-size:19px;line-height:1.4;margin:8px 0 0}
 .career-grid article p:first-of-type{color:#e9f2ff;font-weight:600;font-size:14px}
 @media(max-width:760px){.career-grid,.evidence-row{grid-template-columns:1fr}.evidence-row{gap:7px}.evidence-row a{display:inline-block;margin-right:22px}.hero .hero-title{font-size:clamp(34px,10vw,58px)}}
+
+.role-files{scroll-margin-top:100px;padding-block:40px}
+.role-files h2{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:24px}
+.role-files>div{display:flex;gap:1.4rem;align-items:center;border-top:1px solid #87978b55;padding:18px 0}
+.role-files strong{margin-right:auto}
+.role-files a{color:#c0f675;text-decoration:underline;text-underline-offset:5px;white-space:nowrap}
+@media(max-width:540px){.role-files>div{flex-wrap:wrap;gap:14px}.role-files strong{width:100%}}

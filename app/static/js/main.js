@@ -130,7 +130,7 @@ filterButtons.forEach(button => button.addEventListener("click", () => displayPr
 showProjectsButton?.addEventListener("click", () => displayProjects("all", showProjectsButton.getAttribute("aria-expanded") !== "true"));
 
 const quickAnswers = {
-  focus: { title: "Roles I'm targeting", text: "I'm seeking Junior Data Scientist and Machine Learning Engineer roles from January 2027, including paid internships. My background is in SEO and digital marketing." },
+  focus: { title: "Roles I'm targeting", text: "I'm seeking Machine Learning Engineer, AI Engineer and Junior Data Scientist roles and internships from January 2027. My background is in SEO and digital marketing." },
   projects: { title: "Projects worth reviewing", text: "Start with retail demand forecasting for model evaluation, VisionLab for image classification and FastAPI, or MiniGPT Nexus for local RAG." },
   services: { title: "Ways I can help", text: "I build forecasting models, evaluate classifiers, analyse data in SQL and package Python tools with FastAPI and Docker." },
   approach: { title: "My project approach", text: "Clarify the business question, inspect the available data or code, establish a baseline, document assumptions, validate results, and communicate limitations with practical next steps. I distinguish learning projects from verified client outcomes." }
